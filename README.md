@@ -1,160 +1,160 @@
-\<!-- PROFILE HEADER -->
-
-\<div align="center">
-
-# Hi, I'm Sajan Kumar Das 👋
-
-### QA Engineer | Software Tester | Selenium Automation | UI/UX Testing
-
-Building reliable software through quality assurance, automation, and attention to detail.
-
-\<br>
-
-\
-
-
-\</div>
-
+<div align="center">
+ 
+<img src="https://img.shields.io/badge/SAJAN%20KUMAR%20DAS-SOFTWARE%20TESTER-2563EB?style=for-the-badge&labelColor=0F172A&logo=checkmarx&logoColor=34D399" alt="Sajan Kumar Das - Software Tester" width="760" />
+ 
+<img src="https://img.shields.io/badge/QA%20%26%20AUTOMATION-SELENIUM%20%7C%20PYTHON-7C3AED?style=for-the-badge&labelColor=1E3A8A" alt="QA and Automation Testing" width="520" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1800&color=2563EB&center=true&vCenter=true&width=640&lines=Manual+%26+Functional+Testing;Selenium+WebDriver+%7C+Python+Automation;Regression+%7C+Smoke+%7C+UI+%2F+UX+Testing;Delivering+Quality%2C+One+Release+at+a+Time" alt="Typing SVG" />
+ 
+<br>
+ 
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+ 
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dsajankumar681@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Devsajan--1-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Devsajan-1)
+[![Repositories](https://img.shields.io/badge/Repositories-Browse-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/Devsajan-1?tab=repositories)
+ 
+</div>
+ 
 ---
-
-## 👨‍💻 About Me
-
-I'm a QA enthusiast passionate about software quality, web application testing, and test automation.
-
-- 🔍 Interested in Manual Testing and Automation Testing.
-- 🤖 Working with Selenium WebDriver and Python.
-- 🧪 Experienced in testing web application functionality and user workflows.
-- 🎨 Interested in UI/UX testing and improving user experience.
-- 📊 Creating automated test reports and dashboards.
-- 🚀 Continuously learning new testing technologies and tools.
-
-**My Goal:** To deliver reliable, user-friendly, and high-quality software through effective testing and automation.
-
+ 
+## 👋 About Me
+ 
+I am a **Software Tester** and Computer Science graduate (B.Tech, CGPA 8.1) with a strong foundation in programming, logical thinking and problem solving. I validate application quality through manual and functional testing, and I automate web workflows with **Selenium WebDriver and Python**, supported by clear HTML reports and well-documented defects.
+ 
+I am a fast learner who enjoys working in a team and keeping up with the latest trends in software quality. Alongside testing, I am building my development skills in **Python** to understand applications from the inside out.
+ 
 ---
-
-## 🛠️ Technical Skills & Tools
-
-### Programming & Web Technologies
-
-\<p> \<img src="[https://skillicons.dev/icons?i=python,html,css,js](https://skillicons.dev/icons?i=python,html,css,js)" /> \</p>
-
-### Testing & Automation
-
-\<p> \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Manual%20Testing-007ACC?style=for-the-badge](https://img.shields.io/badge/Manual%20Testing-007ACC?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/UI%2FUX%20Testing-FF69B4?style=for-the-badge](https://img.shields.io/badge/UI%2FUX%20Testing-FF69B4?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Automation%20Testing-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Automation%20Testing-6A5ACD?style=for-the-badge)"/> \</p>
-
-### Development Tools
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" /> \</p>
-
+ 
+## 🧪 Testing Expertise
+ 
+| Discipline | What I Cover |
+|:--|:--|
+| 🔍 **Manual Testing** | Application functionality validation |
+| ⚙️ **Functional Testing** | End-to-end workflow verification |
+| 🎨 **UI Testing** | Interface and visual consistency |
+| 👥 **UX Testing** | Usability evaluation |
+| 🔁 **Regression Testing** | Verification that existing features still work |
+| 💨 **Smoke Testing** | Validation of critical workflows |
+| 🤖 **Automation Testing** | Selenium WebDriver with Python |
+| 🐞 **Bug Reporting** | Defect identification and tracking in Jira |
+ 
 ---
-
-## 🧪 QA & Software Testing Expertise
-
-| Testing Area          | Skills                                            |
-| --------------------- | ------------------------------------------------- |
-| Functional Testing    | Validating application functionality              |
-| UI Testing            | Checking layouts, elements and visual consistency |
-| UX Testing            | Evaluating usability and user experience          |
-| Regression Testing    | Validating existing functionality after changes   |
-| Smoke Testing         | Checking critical application workflows           |
-| Automation Testing    | Selenium WebDriver with Python                    |
-| Cross-Browser Testing | Browser compatibility validation                  |
-| Bug Reporting         | Reproducing, documenting and tracking defects     |
-
+ 
+## 🛠️ Technical Skills
+ 
+| Category | Technologies |
+|:--|:--|
+| **Languages** | Python |
+| **Test Automation** | Selenium WebDriver (Python), explicit waits, failure screenshots, HTML reporting |
+| **Backend** | Microservices |
+| **Web** | HTML, CSS, JavaScript |
+| **Database** | MySQL |
+| **Tools** | Git, GitHub, Postman, Jira, VS Code, Command Prompt |
+| **Operating System** | Windows |
+ 
+<img src="https://skillicons.dev/icons?i=python,selenium,html,css,js,mysql,git,github,postman,vscode,windows" />
+ 
 ---
-
-## 🤖 Selenium Automation Projects
-
-### 1. Web Application Automation Testing
-
-**Technologies:** Python, Selenium WebDriver, HTML, CSS
-
-- Automated login and logout workflows.
-- Validated web application functionality.
-- Tested dropdowns, filters and navigation.
-- Implemented explicit waits and element validation.
-- Generated HTML test execution reports.
-- Captured failure screenshots.
-
-### 2. Automated QA Dashboard
-
-**Technologies:** Python, Selenium, HTML
-
-- Test execution summaries.
-- Pass/fail status reporting.
-- Module-wise test results.
-- Failure reason documentation.
-- HTML-based reporting dashboard.
-
-### 3. ClassLens QA Automation
-
-**Testing Focus:** Educational Web Application
-
-- Overview module testing.
-- Chapter analysis validation.
-- Questions module testing.
-- Student data validation.
-- Filter and dropdown testing.
-- Chapter comparison and percentage validation.
-
+ 
+## 🚀 Featured Projects
+ 
+### 1️⃣ ClassLens QA Automation
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+ 
+*Domain: Educational web application*
+ 
+- Tested the **Overview, Chapters, Questions and Students** modules
+- Validated chapter analysis, exam comparisons, filters, dropdowns and student data
+- Automated test execution with HTML reporting
+ 
+### 2️⃣ Selenium Web Automation
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+ 
+- Automated login and logout workflows, navigation, filters and dropdowns
+- Reliable element handling using **explicit waits**
+- Captured failure screenshots and generated execution reports
+ 
+### 3️⃣ QA Reporting Dashboard
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+ 
+- Presented automated test summaries with module-wise results
+- Clear pass/fail status with documented failure reasons
+ 
 ---
-
-## 📂 Featured Projects
-
-| Project             | Description                       | Technologies      |
-| ------------------- | --------------------------------- | ----------------- |
-| Selenium Automation | Automated web application testing | Python, Selenium  |
-| QA Dashboard        | Automated HTML test reports       | Python, HTML, CSS |
-| UI Testing          | Website interface validation      | HTML, CSS         |
-| Web Testing         | Functional and regression testing | Selenium          |
-
+ 
+## 💼 Experience
+ 
+| Organization | Position | Duration |
+|:--|:--|:--|
+| **Inferentics Private Limited** | Operations Engineer | Dec 2025 – Present |
+| **Grass Roots Pvt. Ltd.** | Process Executive | 1.5 years |
+| **Gloviba Enterprises** | Professional Operations | 1 year |
+| **Trigeo Technology Pvt. Ltd.** | Professional Operations | 6 months |
+ 
 ---
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
-### 🔥 Contribution Activity
-
-\<div align="center">
-
-
-
-\</div>
-
+ 
+## 🎓 Education
+ 
+**Bachelor of Technology, Computer Science Engineering** · 2022
+Raajdhani Engineering College, Bhubaneswar · CGPA 8.1
+ 
 ---
-
-## 🎯 Currently Learning
-
-- Advanced Selenium Automation
-- Python for QA Automation
-- Advanced HTML and CSS
-- API Testing
-- Professional UI/UX Testing
-- Automation Framework Development
-
+ 
+## 🎯 Career Interests
+ 
+![Software Testing](https://img.shields.io/badge/Software_Testing-2563EB?style=flat-square)
+![Automation Testing](https://img.shields.io/badge/Automation_Testing-43B02A?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-7C3AED?style=flat-square)
+![Web Development](https://img.shields.io/badge/Web_Development-E34F26?style=flat-square)
+![Mobile Apps](https://img.shields.io/badge/Mobile_App_Development-0891B2?style=flat-square)
+ 
 ---
-
-## 📫 Connect With Me
-
-\<div align="center">
-
-📧 **Email:** YOUR_EMAIL_ADDRESS
-
-💼 **LinkedIn:** YOUR_LINKEDIN_PROFILE
-
-🐙 **GitHub:** [https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-
+ 
+## 💡 Core Strengths
+ 
+![Analytical](https://img.shields.io/badge/Analytical_Thinking-2563EB?style=flat-square)
+![Logical](https://img.shields.io/badge/Logical_%26_Structured_Thinking-7C3AED?style=flat-square)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-0891B2?style=flat-square)
+![Fast Learner](https://img.shields.io/badge/Fast_Learner-059669?style=flat-square)
+![Team Collaboration](https://img.shields.io/badge/Team_Collaboration-D97706?style=flat-square)
+![Continuous Improvement](https://img.shields.io/badge/Continuous_Improvement-DC2626?style=flat-square)
+ 
 ---
-
-### "Quality is never an accident; it is always the result of intelligent effort."
-
-⭐ Thanks for visiting my GitHub profile!
-
-\</div>
+ 
+## 🌐 Languages
+ 
+English · Hindi · Odia
+ 
+---
+ 
+## 📚 Currently Learning
+ 
+- Advanced Selenium automation frameworks
+- API testing with Postman
+ 
+---
+ 
+## 🤝 Let's Connect
+ 
+I am open to Software Testing and QA Automation opportunities.
+ 
+[![Email](https://img.shields.io/badge/dsajankumar681%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsajankumar681@gmail.com)
+ 
+<div align="center">
+ 
+*Learning continuously. Testing thoroughly. Delivering quality.*
+ 
+ 
+</div>
+ 
