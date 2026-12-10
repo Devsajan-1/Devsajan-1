@@ -108,8 +108,8 @@ Automated test summaries with module-wise results, pass/fail status and document
 |---|---|---|
 | **Inferentics Private Limited** | Operations Engineer | Dec 2025 – Present |
 | **Grass Roots Pvt. Ltd.** | Process Executive | 1.5 years |
-| **Gloviba Enterprises** | Professional Operations | 1 year |
-| **Trigeo Technology Pvt. Ltd.** | Professional Operations | 6 months |
+| **Gloviba Enterprises** | Operation Associate  | 1 year |
+| **Trigeo Technology Pvt. Ltd.** | Apprentice Testing Engineer | 6 months |
  
 <br>
  
