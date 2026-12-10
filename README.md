@@ -15,6 +15,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
  
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dsajankumar681@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sajan_Kumar_Das-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajan-kumar-das-3320b72ba/)
 [![GitHub](https://img.shields.io/badge/GitHub-Devsajan--1-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Devsajan-1)
 [![Repositories](https://img.shields.io/badge/Repositories-Browse-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/Devsajan-1?tab=repositories)
  
@@ -150,6 +151,7 @@ English · Hindi · Odia
 I am open to Software Testing and QA Automation opportunities.
  
 [![Email](https://img.shields.io/badge/dsajankumar681%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsajankumar681@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sajan_Kumar_Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sajan-kumar-das-3320b72ba/)
  
 <div align="center">
  
