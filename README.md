@@ -125,8 +125,12 @@ Raajdhani Engineering College, Bhubaneswar · CGPA 8.1
 ## GitHub Activity
  
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Devsajan-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devsajan-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/Devsajan-1/Devsajan-1/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile details" />
+<img src="https://raw.githubusercontent.com/Devsajan-1/Devsajan-1/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
+</p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/Devsajan-1/Devsajan-1/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+<img src="https://raw.githubusercontent.com/Devsajan-1/Devsajan-1/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
 </p>
  
 <br>
