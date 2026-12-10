@@ -1,146 +1,155 @@
 <div align="center">
  
-<img src="https://img.shields.io/badge/SAJAN%20KUMAR%20DAS-SOFTWARE%20TESTER-2563EB?style=for-the-badge&labelColor=0F172A&logo=checkmarx&logoColor=34D399" alt="Sajan Kumar Das - Software Tester" width="760" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Sajan%20Kumar%20Das&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Tester%20%7C%20QA%20Automation%20Engineer&descSize=18&descAlignY=58" alt="Sajan Kumar Das - Software Tester" width="100%" />
  
-<img src="https://img.shields.io/badge/QA%20%26%20AUTOMATION-SELENIUM%20%7C%20PYTHON-7C3AED?style=for-the-badge&labelColor=1E3A8A" alt="QA and Automation Testing" width="520" />
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1800&color=E0F2FE&background=1E3A8A&center=true&vCenter=true&width=760&height=60&lines=Manual+%26+Functional+Testing;Selenium+WebDriver+%7C+Python+Automation;Regression+%7C+Smoke+%7C+UI+%2F+UX+Testing;Delivering+Quality%2C+One+Release+at+a+Time" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1600&color=0EA5E9&center=true&vCenter=true&width=700&height=40&lines=Manual+%26+Functional+Testing;Selenium+WebDriver+%7C+Python+Automation;Regression+%7C+Smoke+%7C+UI+%2F+UX+Testing;Delivering+Quality%2C+One+Release+at+a+Time" alt="Typing SVG" />
  
 <br>
  
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<a href="mailto:dsajankumar681@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sajan-kumar-das-3320b72ba/"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/Devsajan-1"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
  
-<a href="mailto:dsajankumar681@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/sajan-kumar-das-3320b72ba/"><img src="https://img.shields.io/badge/LinkedIn-Sajan_Kumar_Das-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Devsajan-1"><img src="https://img.shields.io/badge/GitHub-Devsajan--1-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=Devsajan-1&label=Profile+Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Devsajan-1?style=flat-square&color=6366f1" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Devsajan-1?style=flat-square&color=14b8a6" alt="Stars" />
  
 </div>
  
-<hr>
+<br>
  
-<h2>👋 About Me</h2>
+## About Me
  
-<p>I am a <b>Software Tester</b> and Computer Science graduate (B.Tech, CGPA 8.1) with a strong foundation in programming, logical thinking and problem solving. I validate application quality through manual and functional testing, and I automate web workflows with <b>Selenium WebDriver and Python</b>, supported by clear HTML reports and well-documented defects.</p>
- 
-<p>I am a fast learner who enjoys working in a team and keeping up with the latest trends in software quality. <b>Open to Software Testing and QA Automation opportunities.</b></p>
- 
-<hr>
- 
-<h2>🧪 Testing Expertise</h2>
+Software Tester and Computer Science graduate (B.Tech, CGPA 8.1) based in **Bengaluru, India**. I validate application quality through manual and functional testing, and automate web workflows with **Selenium WebDriver and Python**, supported by clear HTML reports and well-documented defects.
  
 <table>
-  <tr><th align="left">Discipline</th><th align="left">What I Cover</th></tr>
-  <tr><td>🔍 <b>Manual Testing</b></td><td>Application functionality validation</td></tr>
-  <tr><td>⚙️ <b>Functional Testing</b></td><td>End-to-end workflow verification</td></tr>
-  <tr><td>🎨 <b>UI Testing</b></td><td>Interface and visual consistency</td></tr>
-  <tr><td>👥 <b>UX Testing</b></td><td>Usability evaluation</td></tr>
-  <tr><td>🔁 <b>Regression Testing</b></td><td>Verification that existing features still work</td></tr>
-  <tr><td>💨 <b>Smoke Testing</b></td><td>Validation of critical workflows</td></tr>
-  <tr><td>🤖 <b>Automation Testing</b></td><td>Selenium WebDriver with Python</td></tr>
-  <tr><td>🐞 <b>Bug Reporting</b></td><td>Defect identification and tracking in Jira</td></tr>
+<tr>
+<td width="50%" valign="top">
+ 
+**Currently**
+- Operations Engineer at **Inferentics Private Limited**
+- Building QA automation for the ClassLens analytics platform
+ 
+</td>
+<td width="50%" valign="top">
+ 
+**Focus**
+- Learning advanced Selenium frameworks
+- Learning Postman API testing
+- **Open to Software Testing and QA Automation roles**
+ 
+</td>
+</tr>
 </table>
  
-<hr>
+<br>
  
-<h2>🛠️ Technical Skills</h2>
+## Tech Stack
  
-<table>
-  <tr><th align="left">Category</th><th align="left">Technologies</th></tr>
-  <tr><td><b>Test Automation</b></td><td>Selenium WebDriver (Python), explicit waits, failure screenshots, HTML reporting</td></tr>
-  <tr><td><b>Language</b></td><td>Python</td></tr>
-  <tr><td><b>Web</b></td><td>HTML, CSS, JavaScript</td></tr>
-  <tr><td><b>Database</b></td><td>MySQL</td></tr>
-  <tr><td><b>Tools</b></td><td>Git, GitHub, Postman, Jira, VS Code, Command Prompt</td></tr>
-  <tr><td><b>Operating System</b></td><td>Windows</td></tr>
-</table>
- 
-<p><img src="https://skillicons.dev/icons?i=python,selenium,html,css,js,mysql,git,github,postman,vscode,windows" alt="Skills" /></p>
- 
-<hr>
- 
-<h2>🚀 Featured Projects</h2>
- 
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <h3>1️⃣ ClassLens QA Automation</h3>
-      <sub><code>Python</code> · <code>Selenium</code> · <code>HTML</code> · <code>CSS</code></sub>
-      <ul>
-        <li>Tested Overview, Chapters, Questions and Students modules</li>
-        <li>Validated chapter analysis, exam comparisons, filters and student data</li>
-        <li>Automated execution with HTML reporting</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h3>2️⃣ Selenium Web Automation</h3>
-      <sub><code>Python</code> · <code>Selenium WebDriver</code></sub>
-      <ul>
-        <li>Automated login and logout, navigation, filters and dropdowns</li>
-        <li>Reliable element handling with explicit waits</li>
-        <li>Failure screenshots and execution reports</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <h3>3️⃣ QA Reporting Dashboard</h3>
-      <sub><code>Python</code> · <code>HTML</code> · <code>CSS</code></sub>
-      <ul>
-        <li>Automated test summaries with module-wise results</li>
-        <li>Pass/fail status with documented failure reasons</li>
-      </ul>
-    </td>
-  </tr>
-</table>
- 
-<hr>
- 
-<h2>💼 Experience</h2>
- 
-<table>
-  <tr><th align="left">Organization</th><th align="left">Position</th><th align="left">Duration</th></tr>
-  <tr><td><b>Inferentics Private Limited</b></td><td>Operations Engineer</td><td>Dec 2025 – Present</td></tr>
-  <tr><td><b>Grass Roots Pvt. Ltd.</b></td><td>Process Executive</td><td>1.5 years</td></tr>
-  <tr><td><b>Gloviba Enterprises</b></td><td>Professional Operations</td><td>1 year</td></tr>
-  <tr><td><b>Trigeo Technology Pvt. Ltd.</b></td><td>Professional Operations</td><td>6 months</td></tr>
-</table>
- 
-<hr>
- 
-<h2>🎓 Education &amp; Languages</h2>
- 
-<p><b>Bachelor of Technology, Computer Science Engineering</b> · 2022<br>
-Raajdhani Engineering College, Bhubaneswar · CGPA 8.1</p>
- 
-<p><b>Languages:</b> English · Hindi · Odia</p>
- 
-<hr>
- 
-<h2>💡 Core Strengths</h2>
- 
-<p>
-<img src="https://img.shields.io/badge/Analytical_Thinking-2563EB?style=flat-square" alt="Analytical Thinking" />
-<img src="https://img.shields.io/badge/Logical_%26_Structured_Thinking-7C3AED?style=flat-square" alt="Logical Thinking" />
-<img src="https://img.shields.io/badge/Problem_Solving-0891B2?style=flat-square" alt="Problem Solving" />
-<img src="https://img.shields.io/badge/Fast_Learner-059669?style=flat-square" alt="Fast Learner" />
-<img src="https://img.shields.io/badge/Team_Collaboration-D97706?style=flat-square" alt="Team Collaboration" />
-<img src="https://img.shields.io/badge/Continuous_Improvement-DC2626?style=flat-square" alt="Continuous Improvement" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,selenium,html,css,js,mysql,git,github,postman,vscode,windows&theme=light" alt="Tech stack" />
 </p>
  
-<hr>
+| Area | Tools and Techniques |
+|---|---|
+| **Test Automation** | Selenium WebDriver (Python), explicit waits, failure screenshots, HTML reporting |
+| **Testing Types** | Manual, Functional, UI/UX, Regression, Smoke |
+| **Defect Tracking** | Jira, Postman |
+| **Version Control** | Git, GitHub |
+| **Database** | MySQL |
  
-<h2>🤝 Let's Connect</h2>
+<br>
  
-<p>I am open to Software Testing and QA Automation opportunities.</p>
+## Featured Projects
  
-<p>
-<a href="mailto:dsajankumar681@gmail.com"><img src="https://img.shields.io/badge/dsajankumar681%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/sajan-kumar-das-3320b72ba/"><img src="https://img.shields.io/badge/LinkedIn-Sajan_Kumar_Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<table>
+<tr>
+<td width="33%" valign="top">
+ 
+### ClassLens QA Automation
+![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-14B8A6?style=flat-square&logo=selenium&logoColor=white)
+ 
+Regression suite covering Overview, Chapters, Questions and Students modules. Validates chapter analysis, exam comparisons, filters and student data, with HTML reports.
+ 
+[View repository](https://github.com/Devsajan-1)
+ 
+</td>
+<td width="33%" valign="top">
+ 
+### Selenium Web Automation
+![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white)
+![WebDriver](https://img.shields.io/badge/WebDriver-6366F1?style=flat-square)
+ 
+Automated login/logout, navigation, filters and dropdowns using explicit waits, with failure screenshots and execution reports.
+ 
+[View repository](https://github.com/Devsajan-1)
+ 
+</td>
+<td width="33%" valign="top">
+ 
+### QA Reporting Dashboard
+![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML%2FCSS-0EA5E9?style=flat-square)
+ 
+Automated test summaries with module-wise results, pass/fail status and documented failure reasons.
+ 
+[View repository](https://github.com/Devsajan-1)
+ 
+</td>
+</tr>
+</table>
+ 
+<br>
+ 
+## Experience
+ 
+| Organization | Role | Duration |
+|---|---|---|
+| **Inferentics Private Limited** | Operations Engineer | Dec 2025 – Present |
+| **Grass Roots Pvt. Ltd.** | Process Executive | 1.5 years |
+| **Gloviba Enterprises** | Professional Operations | 1 year |
+| **Trigeo Technology Pvt. Ltd.** | Professional Operations | 6 months |
+ 
+<br>
+ 
+## Education
+ 
+**B.Tech, Computer Science Engineering** · 2022
+Raajdhani Engineering College, Bhubaneswar · CGPA 8.1
+ 
+**Languages:** English · Hindi · Odia
+ 
+<br>
+ 
+## GitHub Activity
+ 
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Devsajan-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devsajan-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Top languages" />
 </p>
+ 
+<br>
+ 
+## Core Strengths
+ 
+![Analytical Thinking](https://img.shields.io/badge/Analytical_Thinking-1D4ED8?style=for-the-badge)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-0EA5E9?style=for-the-badge)
+![Fast Learner](https://img.shields.io/badge/Fast_Learner-14B8A6?style=for-the-badge)
+![Team Collaboration](https://img.shields.io/badge/Team_Collaboration-6366F1?style=for-the-badge)
+ 
+<br>
  
 <div align="center">
+ 
+## Let's Connect
+ 
+<a href="mailto:dsajankumar681@gmail.com"><img src="https://img.shields.io/badge/dsajankumar681%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sajan-kumar-das-3320b72ba/"><img src="https://img.shields.io/badge/LinkedIn-Sajan_Kumar_Das-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+ 
 <i>Learning continuously. Testing thoroughly. Delivering quality.</i>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="" />
+ 
 </div>
  
